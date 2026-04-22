@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyPortfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="logo">RODNEYFOLIO</div>
+
+      <nav class="nav-links">
+        <a href="#" class="nav-link active" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="rapper">Artists</a>
+        <a href="#" class="nav-link" data-page="superheld">Superheld</a>
+        <a href="#" class="nav-link" data-page="auto">Auto</a>
+        <a href="#" class="nav-link" data-page="fussballer">Fussballer</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page active visible" id="home">
+    <div class="container">
+      <div class="hero">
+        <p class="eyebrow">PERSÖNLICHES PORTFOLIO</p>
+        <h1>Meine <span class="grad-home">Lieblingssachen</span></h1>
+        <p class="subtext">
+          Eine persönliche Sammlung meiner Favoriten — Artists, Superheld, Auto und der beste Fussballer der Welt.
+        </p>
+      </div>
+
+      <div class="grid">
+        <article class="card" data-target="rapper">
+          <div class="card-bg rapper-grid">
+            <img src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/f09c8b67f_IMG_9834.JPG" alt="Michael Jackson">
+            <img src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/10277371c_IMG_9832.JPG" alt="Lil Baby">
+            <img src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/1fc0371ad_IMG_9836.png" alt="Gunna">
+            <img src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/fdf10f604_IMG_9833.JPG" alt="Drake">
+            <img src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/61ba780aa_IMG_9835.JPG" alt="Dave">
+          </div>
+          <div class="overlay overlay-rapper"></div>
+          <div class="gloss"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <div class="badge gold">🎤</div>
+              <div class="arrow">↗</div>
+            </div>
+            <div>
+              <h3>Top 5 Artists</h3>
+              <p>Rodney's Radio</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-target="superheld">
+          <img class="card-bg cover" src="black panther.jpg" alt="Black Panther">
+          <div class="overlay overlay-super"></div>
+          <div class="gloss"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <div class="badge badge-purple">🛡️</div>
+              <div class="arrow">↗</div>
+            </div>
+            <div>
+              <h3>Superheld</h3>
+              <p>Black Panther — Wakanda Forever</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-target="auto">
+          <img class="card-bg cover" src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/c3d34ac73_generated_image.png" alt="Ferrari 812 Spyder">
+          <div class="overlay overlay-auto"></div>
+          <div class="gloss"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <div class="badge badge-red">🚗</div>
+              <div class="arrow">↗</div>
+            </div>
+            <div>
+              <h3>Traumauto</h3>
+              <p>Ferrari 812 Superfast</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-target="fussballer">
+          <img class="card-bg cover" src="Messi.jpg" alt="Messi">
+          <div class="overlay overlay-ball"></div>
+          <div class="gloss"></div>
+          <div class="card-content">
+            <div class="card-top">
+              <div class="badge badge-blue">🏆</div>
+              <div class="arrow">↗</div>
+            </div>
+            <div>
+              <h3>Bester Fussballer</h3>
+              <p>Lionel Messi — der G.O.A.T.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="page theme-rapper" id="rapper">
+    <div class="orb orb-amber a1"></div>
+    <div class="orb orb-amber a2"></div>
+
+    <div class="container narrow">
+      <div class="title">
+        <div class="pill rapper-pill">🎤 TOP 5</div>
+        <h1>Meine <span class="grad-rapper">Top 5 Artists</span></h1>
+        <p class="subtext">Rodney's Radio</p>
+      </div>
+
+      <div class="list">
+        <div class="row">
+          <div class="rank">👑</div>
+          <div class="thumb-wrap">
+            <img class="thumb" src="IMG_9834.JPG" alt="Michael Jackson">
+            <div class="ring"></div>
+          </div>
+          <div class="info">
+            <h3>Michael Jackson</h3>
+            <p>King of Pop</p>
+          </div>
+          <div class="big-num">01</div>
+        </div>
+
+        <div class="row">
+          <div class="rank">#2</div>
+          <img class="thumb" src="IMG_9832.JPG" alt="Lil Baby">
+          <div class="info">
+            <h3>Lil Baby</h3>
+            <p>cbfw</p>
+          </div>
+          <div class="big-num">02</div>
+        </div>
+
+        <div class="row">
+          <div class="rank">#3</div>
+          <img class="thumb" src="IMG_9836.png" alt="Gunna">
+          <div class="info">
+            <h3>Gunna</h3>
+            <p>G Gunna</p>
+          </div>
+          <div class="big-num">03</div>
+        </div>
+
+        <div class="row">
+          <div class="rank">#4</div>
+          <img class="thumb" src="IMG_9833.JPG" alt="Drake">
+          <div class="info">
+            <h3>Drake</h3>
+            <p>Iceman</p>
+          </div>
+          <div class="big-num">04</div>
+        </div>
+
+        <div class="row">
+          <div class="rank">#5</div>
+          <img class="thumb" src="IMG_9835.JPG" alt="Dave">
+          <div class="info">
+            <h3>Dave</h3>
+            <p>Streatham</p>
+          </div>
+          <div class="big-num">05</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page theme-super" id="superheld">
+    <div class="orb orb-purple p1"></div>
+    <div class="orb orb-purple p2"></div>
+    <div class="orb orb-purple p3"></div>
+
+    <div class="container feature">
+      <div class="title">
+        <div class="pill super-pill">🛡️ MEIN SUPERHELD</div>
+        <h1>Black <span class="grad-super">Panther</span></h1>
+        <p class="subtext purple-text">König von Wakanda</p>
+      </div>
+
+      <div class="hero-wrap">
+        <div class="hero-ring"></div>
+        <div class="hero-glow purple-glow"></div>
+        <img class="hero-img" src="black panther.jpg" alt="Black Panther">
+      </div>
+
+      <div class="stats">
+        <div class="stat super-box">
+          <span>Herkunft</span>
+          <strong>Wakanda</strong>
+        </div>
+        <div class="stat super-box">
+          <span>Anzug</span>
+          <strong>Vibranium</strong>
+        </div>
+        <div class="stat super-box">
+          <span>Motto</span>
+          <strong>Wakanda Forever</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page theme-auto" id="auto">
+    <div class="orb orb-red r1"></div>
+    <div class="orb orb-red r2"></div>
+
+    <div class="container">
+      <div class="title">
+        <div class="pill auto-pill">🚗 TRAUMAUTO</div>
+        <h1>Ferrari <span class="grad-auto">812 Superfast</span></h1>
+        <p class="subtext">Italienische Perfektion · Offene Leidenschaft</p>
+      </div>
+
+      <div class="auto-card">
+        <img src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/c3d34ac73_generated_image.png" alt="Ferrari 812 Spyder">
+        <div class="auto-shade"></div>
+        <div class="auto-caption">
+          <span>MODELL</span>
+          <strong>Ferrari 812 Superfast</strong>
+        </div>
+      </div>
+
+      <div class="specs">
+        <div class="spec">
+          <div class="spec-top">
+            <div class="spec-icon">⏱️</div>
+            <span>Top-Speed</span>
+          </div>
+          <strong>340 km/h</strong>
+        </div>
+
+        <div class="spec">
+          <div class="spec-top">
+            <div class="spec-icon">⚡</div>
+            <span>Leistung</span>
+          </div>
+          <strong>800 PS</strong>
+        </div>
+
+        <div class="spec">
+          <div class="spec-top">
+            <div class="spec-icon">🔥</div>
+            <span>0 – 100</span>
+          </div>
+          <strong>2.9 s</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="page theme-ball" id="fussballer">
+    <div class="orb orb-blue b1"></div>
+    <div class="orb orb-blue b2"></div>
+    <div class="orb orb-red b3"></div>
+
+    <div class="container feature">
+      <div class="title">
+        <div class="pill ball-pill">🏆 BESTER FUSSBALLER DER WELT</div>
+        <h1>Lionel <span class="grad-ball">Messi</span></h1>
+        <p class="subtext white-text">Der G.O.A.T · La Pulga · Weltmeister 2022</p>
+      </div>
+
+      <div class="hero-wrap">
+        <div class="hero-ring"></div>
+        <div class="hero-glow white-glow"></div>
+        <img class="hero-img" src="https://media.base44.com/images/public/69e5f4272993857f1b65dc25/434ac8844_generated_0fb96b1a.png" alt="Lionel Messi">
+      </div>
+
+      <div class="stats">
+        <div class="stat ball-box">
+          <span>Ballon d'Or</span>
+          <strong>8×</strong>
+        </div>
+        <div class="stat ball-box">
+          <span>WM-Titel</span>
+          <strong>2022</strong>
+        </div>
+        <div class="stat ball-box">
+          <span>Tore (Karriere)</span>
+          <strong>850+</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
